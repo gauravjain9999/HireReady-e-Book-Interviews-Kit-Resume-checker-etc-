@@ -120,7 +120,7 @@ export default function Home() {
         </div>
       </section>
 
-      <CtaBand title="Get the complete interview bundle" text="All five eBooks with free lifetime updates." to="/ebooks#bundle" label="See the bundle" />
+      <CtaBand title="Get the complete interview bundle" text="All six eBooks with free lifetime updates." to="/ebooks#bundle" label="See the bundle" />
     </main>
   )
 }

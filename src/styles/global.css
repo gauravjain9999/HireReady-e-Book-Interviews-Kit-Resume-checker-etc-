@@ -230,3 +230,11 @@ input[aria-invalid=true]{border-color:var(--red)}
 details.q.done>summary{color:var(--muted)}
 details .ans .check{margin-top:4px}
 .auth-box .msg.info{margin-bottom:0}
+
+/* policy pages (About, Contact, Privacy, Terms) */
+.legal h2{font-size:22px;line-height:1.25;margin:1.6em 0 .4em}
+.legal ul{padding-left:20px;margin:0 0 1em}.legal li{margin-bottom:6px}
+
+/* "coming soon" card on the eBooks page */
+.cv-soon{background:repeating-linear-gradient(135deg,rgb(255 255 255/.06) 0 12px,transparent 12px 24px),linear-gradient(160deg,#3d3d3d,#151515)}
+.book.soon{border-style:dashed}

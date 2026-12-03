@@ -2,7 +2,7 @@
 export const SITE = {
   name: 'HireReady',
   url: 'https://www.yourdomain.com', // no trailing slash
-  email: 'hello@yourdomain.com',
+  email: 'codewithgaurav.in@gmail.com',
   currency: '₹',
   currencyCode: 'INR',
   locale: 'en_IN',

@@ -3,6 +3,7 @@ import { breadcrumbSchema, faqSchema } from '../utils/schema'
 import Breadcrumbs from '../components/common/Breadcrumbs'
 import Faq from '../components/common/Faq'
 import BookGrid from '../components/books/BookGrid'
+import ComingSoonCard from '../components/books/ComingSoonCard'
 import { SITE, absoluteUrl } from '../config/site'
 import { BOOKS } from '../data/books'
 import { EBOOK_FAQS } from '../data/faqs'
@@ -60,8 +61,9 @@ export default function Ebooks() {
 
       <section className="band" style={{ paddingTop: 8 }}>
         <div className="wrap">
-          <BookGrid books={BOOKS} />
-          <p className="note">Sample titles and prices. Edit them, and add your payment links, in src/data/books.js.</p>
+          <BookGrid books={BOOKS}>
+            <ComingSoonCard />
+          </BookGrid>
         </div>
       </section>
 

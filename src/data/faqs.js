@@ -8,6 +8,5 @@ export const HOME_FAQS = [
 export const EBOOK_FAQS = [
   { q: 'What format are the eBooks in?', a: 'PDF, optimised for both mobile and desktop reading.' },
   { q: 'Do I get future updates?', a: 'Yes. Updated editions are emailed to every buyer at no extra cost.' },
-  { q: 'Can I get a refund?', a: 'See the refund policy linked in the footer.' },
   { q: 'Do you offer student or college bulk pricing?', a: 'Yes. Email us with your college name and the number of students.' },
 ]

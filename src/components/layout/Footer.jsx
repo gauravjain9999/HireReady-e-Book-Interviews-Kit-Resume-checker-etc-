@@ -1,9 +1,12 @@
+import { useSelector } from 'react-redux'
 import { Link } from 'react-router-dom'
 import { SITE } from '../../config/site'
 import { CATEGORIES } from '../../data/companies'
+import { selectUser } from '../../store/slices/authSlice'
 import Brand from './Brand'
 
 export default function Footer() {
+  const user = useSelector(selectUser)
   return (
     <footer className="foot">
       <div className="wrap">
@@ -23,19 +26,17 @@ export default function Footer() {
           <h3>Resources</h3>
           <Link to="/ebooks">eBooks</Link>
           <Link to="/resume-builder">ATS Resume Builder</Link>
-          <Link to="/login">Log in / Sign up</Link>
+          {user ? <Link to="/account">My account</Link> : <Link to="/login">Log in / Sign up</Link>}
         </div>
         <div>
           <h3>Company</h3>
           <Link to="/about">About</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/privacy-policy">Privacy policy</Link>
-          <Link to="/refund-policy">Refund policy</Link>
           <Link to="/terms">Terms</Link>
         </div>
         <div className="base">
           <span>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</span>
-          <span>Company names are trademarks of their owners; this site is not affiliated with them.</span>
         </div>
       </div>
     </footer>

@@ -1,47 +1,54 @@
 /* eBooks — SAMPLE content. Replace titles, prices and payment links with your own.
    buyUrl: your Razorpay Payment Page / Instamojo / Gumroad / Lemon Squeezy link.
    Product schema on the eBooks page is generated from this file, so prices stay in sync. */
+import faangDsaSamplePdf from '../assets/Cracking-FAANG-DSA-Sample.pdf?url'
+import systemDesignSamplePdf from '../assets/System-Design-Interview-Playbook.pdf?url'
+import serviceBasedSamplePdf from '../assets/Service-Based-Placement-Kit.pdf?url'
+import behaviouralSamplePdf from '../assets/Behavioural-Rounds-Decoded.pdf?url'
+import atsResumeSamplePdf from '../assets/The-ATS-Resume-Handbook.pdf?url'
+import bundleSamplePdf from '../assets/Complete-Interview-Bundle.pdf?url'
+
 export const BOOKS = [
   {
-    id: 'faang-dsa', title: 'Cracking FAANG DSA', sub: '150 patterns, 400 solved problems', color: 'cv-red',
-    price: 499, was: 999, pages: 320, level: 'Intermediate → Advanced', badge: 'Bestseller',
-    description: '150 DSA patterns and 400 solved problems for FAANG interviews.',
-    points: ['Sliding window, two pointers, graphs, DP — pattern by pattern', 'Java, Python and C++ solutions', 'Company-tagged problem sets'],
-    buyUrl: 'https://rzp.io/l/your-payment-link-1',
+    id: 'faang-dsa', title: 'Cracking FAANG DSA — Sample', sub: 'Free preview of the full guide', color: 'cv-red',
+    price: 0, was: 499, pages: 25, level: 'Intermediate → Advanced', badge: 'Free',
+    description: 'Free sample of Cracking FAANG DSA: core patterns and solved problems for FAANG interviews.',
+    points: ['Sliding window, two pointers, graphs, DP — pattern by pattern', 'Worked solutions with explanations', 'Read online or download, no sign-up'],
+    pdfUrl: faangDsaSamplePdf,
   },
   {
-    id: 'system-design', title: 'System Design Interview Playbook', sub: 'From URL shortener to WhatsApp', color: 'cv-slate',
-    price: 599, was: 1199, pages: 280, level: 'SDE-2 and above', badge: 'New',
-    description: '25 end-to-end system designs with capacity estimation.',
-    points: ['25 end-to-end designs with diagrams', 'Capacity estimation cheat sheets', 'How to drive a 45-minute round'],
-    buyUrl: 'https://rzp.io/l/your-payment-link-2',
+    id: 'system-design', title: 'System Design Interview Playbook — Sample', sub: 'Free preview of the full guide', color: 'cv-slate',
+    price: 0, was: 599, pages: 25, level: 'SDE-2 and above', badge: 'Free',
+    description: 'Free sample of the System Design Interview Playbook: end-to-end designs and capacity estimation.',
+    points: ['End-to-end designs with diagrams', 'Capacity estimation walkthroughs', 'Read online or download, no sign-up'],
+    pdfUrl: systemDesignSamplePdf,
   },
   {
-    id: 'service-based', title: 'Service-Based Placement Kit', sub: 'TCS · Infosys · Wipro · Accenture', color: 'cv-teal',
-    price: 249, was: 499, pages: 190, level: 'Freshers', badge: '',
-    description: 'Aptitude, coding and HR prep for TCS, Infosys, Wipro, Accenture and Cognizant.',
-    points: ['Aptitude, verbal and coding sections', 'Previous-pattern mock papers', 'HR round scripts'],
-    buyUrl: 'https://rzp.io/l/your-payment-link-3',
+    id: 'service-based', title: 'Service-Based Placement Kit — Sample', sub: 'TCS · Infosys · Wipro · Accenture', color: 'cv-teal',
+    price: 0, was: 249, pages: 26, level: 'Freshers', badge: 'Free',
+    description: 'Free sample of the Service-Based Placement Kit: aptitude, coding and HR prep for TCS, Infosys, Wipro, Accenture and Cognizant.',
+    points: ['Aptitude, verbal and coding sections', 'Previous-pattern practice questions', 'Read online or download, no sign-up'],
+    pdfUrl: serviceBasedSamplePdf,
   },
   {
-    id: 'behavioural', title: 'Behavioural Rounds, Decoded', sub: 'STAR stories that get offers', color: 'cv-ink',
-    price: 299, was: 599, pages: 140, level: 'All levels', badge: '',
-    description: 'STAR stories and model answers for behavioural interviews.',
-    points: ['40 question types with model answers', 'Amazon Leadership Principles mapped', 'Salary negotiation scripts'],
-    buyUrl: 'https://rzp.io/l/your-payment-link-4',
+    id: 'behavioural', title: 'Behavioural Rounds, Decoded — Sample', sub: 'STAR stories that get offers', color: 'cv-ink',
+    price: 0, was: 299, pages: 25, level: 'All levels', badge: 'Free',
+    description: 'Free sample of Behavioural Rounds, Decoded: STAR stories and model answers for behavioural interviews.',
+    points: ['Common question types with model answers', 'STAR story framework', 'Read online or download, no sign-up'],
+    pdfUrl: behaviouralSamplePdf,
   },
   {
-    id: 'resume-guide', title: 'The ATS Resume Handbook', sub: 'Get past the bots, get the call', color: 'cv-sand',
-    price: 199, was: 399, pages: 96, level: 'All levels', badge: '',
-    description: 'ATS-safe templates, bullet formulas and keyword mapping.',
-    points: ['10 ATS-safe templates', 'Bullet formulas with metrics', 'Keyword mapping worksheet'],
-    buyUrl: 'https://rzp.io/l/your-payment-link-5',
+    id: 'resume-guide', title: 'The ATS Resume Handbook — Sample', sub: 'Get past the bots, get the call', color: 'cv-sand',
+    price: 0, was: 199, pages: 26, level: 'All levels', badge: 'Free',
+    description: 'Free sample of The ATS Resume Handbook: ATS-safe formatting, bullet formulas and keyword mapping.',
+    points: ['ATS-safe resume formatting', 'Bullet formulas with metrics', 'Read online or download, no sign-up'],
+    pdfUrl: atsResumeSamplePdf,
   },
   {
-    id: 'bundle', title: 'Complete Interview Bundle', sub: 'All 5 eBooks + future updates', color: 'cv-plum',
-    price: 1299, was: 3695, pages: 1026, level: 'Everything', badge: 'Best value', isBundle: true,
-    description: 'All five HireReady eBooks with lifetime updates.',
-    points: ['Every eBook above', 'Free lifetime updates', 'Priority email support'],
-    buyUrl: 'https://rzp.io/l/your-payment-link-bundle',
+    id: 'bundle', title: 'Complete Interview Bundle — Sample', sub: 'All 5 eBooks in one preview', color: 'cv-plum',
+    price: 0, was: 1299, pages: 128, level: 'Everything', badge: 'Free', isBundle: true,
+    description: 'Free sample of the Complete Interview Bundle: a preview of all five HireReady eBooks.',
+    points: ['Preview of all five eBooks', 'DSA, system design, placement, behavioural and resume prep', 'Read online or download, no sign-up'],
+    pdfUrl: bundleSamplePdf,
   },
 ]

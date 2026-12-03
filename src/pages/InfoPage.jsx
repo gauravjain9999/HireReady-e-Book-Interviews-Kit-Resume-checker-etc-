@@ -11,10 +11,14 @@ export default function InfoPage({ page }) {
     <main id="main">
       <Seo title={p.title} description={p.description} path={pathname} />
       <section className="band">
-        <div className="wrap" style={{ maxWidth: 820 }}>
+        <div className="wrap legal" style={{ maxWidth: 820 }}>
           <Breadcrumbs items={[['Home', '/'], [p.title, pathname]]} />
           <h1>{p.title}</h1>
-          {p.body.map(t => <p key={t}>{t}</p>)}
+          {p.body.map((item, i) => {
+            if (item.h) return <h2 key={i}>{item.h}</h2>
+            if (item.list) return <ul key={i}>{item.list.map(li => <li key={li}>{li}</li>)}</ul>
+            return <p key={i}>{item}</p>
+          })}
         </div>
       </section>
     </main>
